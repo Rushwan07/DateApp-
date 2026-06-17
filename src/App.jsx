@@ -197,7 +197,7 @@ function LandingPage({ onYesClick }) {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.2 }}
       >
-        <h1 className="text-6xl md:text-8xl font-bold text-white mb-4 animate-pulse-heart">
+        <h1 className="text-6xl md:text-8xl font-bold text-white mb-4 animate-pulse-heart select-none">
           Hey ❤️
         </h1>
       </motion.div>
@@ -206,7 +206,7 @@ function LandingPage({ onYesClick }) {
         {tooltip && (
           <motion.div
             style={{ marginTop: "20px" }}
-            className="text-[1.4rem] text-bold text-pink-300 px-6 py-3 bg-white/95 backdrop-blur-md rounded-2xl border-2 border-pink-300 shadow-2xl shadow-pink-500/30 whitespace-nowrap"
+            className="select-none text-[1.4rem] text-bold text-pink-300 px-6 py-3 bg-white/95 backdrop-blur-md rounded-2xl border-2 border-pink-300 shadow-2xl shadow-pink-500/30 whitespace-nowrap"
           >
             ✨ {tooltip}
           </motion.div>
@@ -265,7 +265,7 @@ function LandingPage({ onYesClick }) {
         )}
       </AnimatePresence> */}
       <motion.p
-        className="text-xl md:text-2xl text-pink-200 mb-4"
+        className="text-xl md:text-2xl text-pink-200 mb-4 select-none"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.8, delay: 0.8 }}
@@ -284,7 +284,7 @@ function LandingPage({ onYesClick }) {
             animate={{ scale: 1, opacity: 1 }}
             transition={{ duration: 0.5, type: "spring" }}
           >
-            <h2 className="text-3xl md:text-5xl font-bold text-white mb-12 text-center">
+            <h2 className="text-3xl md:text-5xl font-bold text-white mb-12 text-center select-none">
               <TypewriterText
                 text="Will you go on a date with me? 🥺"
                 delay={2000}
@@ -400,8 +400,8 @@ function DateForm({ onSubmit }) {
       image: "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400",
     },
     {
-      value: "momos",
-      label: "Momos",
+      value: "Noodles",
+      label: "Noodles",
       image:
         "https://images.unsplash.com/photo-1626804475297-41608ea09aeb?w=400",
     },
@@ -554,7 +554,7 @@ function DateForm({ onSubmit }) {
 
           {/* Time Selection */}
           <div>
-            <label className="block text-white text-lg font-semibold mb-2">
+            <label className="block text-white text-lg font-semibold mb-2 select-none">
               What time should we meet? ⏰
             </label>
             <select
@@ -604,9 +604,8 @@ function SuccessScreen({ formData, onReset }) {
   const [randomMessage, setRandomMessage] = useState("");
 
   const gifs = [
-    "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWJxMGd5cjF3czF4aWMyMHlkMXZ3OXB0OXVxZmZtOXVxZmZtOXVxZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26FLdmIp6wJr91JAI/giphy.gif",
-    "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Z3czF4aWMyMHlkMXZ3OXB0OXVxZmZtOXVxZmZtOXVxZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HlBO7eyXzSZkJri/giphy.gif",
     "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3Z3czF4aWMyMHlkMXZ3OXB0OXVxZmZtOXVxZmZtOXVxZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MDJ9IbxxvDUQM/giphy.gif",
+    "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWJxMGd5cjF3czF4aWMyMHlkMXZ3OXB0OXVxZmZtOXVxZmZtOXVxZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26FLdmIp6wJr91JAI/giphy.gif",
     "https://media.tenor.com/4DiFwww6548AAAAi/kitty.gif",
     "https://media1.tenor.com/m/5ot5ADGxJdAAAAAd/hello.gif",
     "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExanVsd2lsa2NnbTQ5cHdncm0xc2E4djlmbnUydXV5ZzdnZ2ltNXc0dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LR5GeZFCwDRcpG20PR/giphy.gif",
@@ -706,7 +705,7 @@ function SuccessScreen({ formData, onReset }) {
         animate={{ scale: 1, opacity: 1 }}
         transition={{ duration: 0.5, type: "spring", delay: 0.2 }}
       >
-        <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 animate-bounce">
+        <h1 className="text-5xl md:text-7xl font-bold text-white mb-4 animate-bounce select-none">
           It's a Date! 🎉❤️
         </h1>
 
