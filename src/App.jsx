@@ -782,13 +782,16 @@ function SuccessScreen({ formData, onReset }) {
 
           <div
             className="
+            w-full
+            overflow-hidden
+            text-center
         absolute
         bottom-4
         left-1/2
         -translate-x-1/2
 
-        bg-white/20
-        backdrop-blur-xl
+        
+       
 
         px-6
         py-3
