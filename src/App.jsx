@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import confetti from "canvas-confetti";
+import Mamuimage from "./assets/Mamuimage.jpeg";
 import "./App.css";
 
 // Floating Hearts Background Component
@@ -720,40 +721,119 @@ function SuccessScreen({ formData, onReset }) {
       </motion.div>
 
       <motion.div
-        className="w-full max-w-md bg-white/20 backdrop-blur-lg rounded-3xl p-8 shadow-2xl border border-white/30 mb-8"
-        style={{ padding: "20px" }}
+        className="
+    w-full
+    max-w-5xl
+
+    bg-white/10
+    backdrop-blur-2xl
+
+    rounded-[32px]
+
+    p-6 md:p-8
+
+    border border-white/20
+
+    shadow-[0_20px_60px_rgba(255,105,180,0.25)]
+
+    mb-8
+  "
         initial={{ y: 50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.4 }}
       >
-        <h3 className="text-xl font-semibold text-white mb-4 text-center">
-          Here are the details 💕
+        <h3 className="text-2xl md:text-3xl font-bold text-white text-center mb-6">
+          Our Date Is Official 💕✨
         </h3>
 
-        <div className="space-y-4">
-          <div className="flex items-center justify-between p-4 bg-white/10 rounded-xl">
-            <span className="text-white text-lg">📅 Date:</span>
-            <span className="text-white font-bold text-lg">
+        {/* GIF / IMAGE */}
+        <div
+          className="relative overflow-hidden rounded-3xl mb-8"
+          style={{ padding: "10px" }}
+        >
+          <img
+            src={Mamuimage}
+            alt="Cute Romantic GIF"
+            className="
+        w-full
+        h-[250px]
+        sm:h-[350px]
+        md:h-[450px]
+
+        object-cover
+
+        rounded-3xl
+
+        shadow-2xl
+      "
+          />
+
+          <div
+            className="
+        absolute
+        inset-0
+
+        bg-gradient-to-t
+        from-black/70
+        via-transparent
+        to-transparent
+      "
+          />
+
+          <div
+            className="
+        absolute
+        bottom-4
+        left-1/2
+        -translate-x-1/2
+
+        bg-white/20
+        backdrop-blur-xl
+
+        px-6
+        py-3
+
+        rounded-full
+
+        text-white
+        font-bold
+        text-lg
+      "
+          >
+            ❤️ Date Confirmed ❤️
+          </div>
+        </div>
+
+        {/* DETAILS */}
+        <div className="grid gap-4" style={{ padding: "10px" }}>
+          <div className="flex items-center justify-between p-4 bg-white/10 rounded-2xl">
+            <span className="text-white text-lg">📅 Date</span>
+            <span className="text-white font-bold">
               {formatDate(formData.date)}
             </span>
           </div>
 
-          <div className="flex items-center justify-between p-4 bg-white/10 rounded-xl">
-            <span className="text-white text-lg">🍕 Food:</span>
-            <span className="text-white font-bold text-lg">
+          <div className="flex items-center justify-between p-4 bg-white/10 rounded-2xl">
+            <span className="text-white text-lg">🍕 Food</span>
+            <span className="text-white font-bold">
               {getFoodEmoji(formData.food)}{" "}
               {formData.food.charAt(0).toUpperCase() + formData.food.slice(1)}
             </span>
           </div>
 
-          <div className="flex items-center justify-between p-4 bg-white/10 rounded-xl">
-            <span className="text-white text-lg">⏰ Time:</span>
-            <span className="text-white font-bold text-lg">
-              {formData.time}
-            </span>
+          <div className="flex items-center justify-between p-4 bg-white/10 rounded-2xl">
+            <span className="text-white text-lg">⏰ Time</span>
+            <span className="text-white font-bold">{formData.time}</span>
           </div>
         </div>
       </motion.div>
+
+      <div className="">
+        <img
+          src="C:\Users\rushd\OneDrive\Desktop\Assessments\Mamu Date App\Date app\src\assets\WhatsApp Image 2026-06-18 at 10.03.53 PM.jpeg"
+          alt=""
+        />
+      </div>
 
       {/* GIF Section */}
       <motion.div
